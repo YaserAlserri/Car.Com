@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>اتصل بنا - سيارات.كوم</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="container header-content">
+    <a href="index.html" class="logo">سيارات<span>.كوم</span></a>
+    <button class="menu-toggle" aria-label="القائمة">☰</button>
+    <nav>
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="cars.html">السيارات</a></li>
+        <li><a href="booking.html">الشراء</a></li>
+        <li><a href="about.html">عن الموقع</a></li>
+        <li><a href="contact.html" class="active">اتصل بنا</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <div class="hero">
+      <div class="hero-content">
+        <h1>تواصل معنا</h1>
+        <p>نحن هنا لمساعدتك في أي استفسار</p>
+      </div>
+    </div>
+
+    <div class="contact-content" style="display:grid;gap:1.25rem;grid-template-columns:1fr;max-width:900px;margin-inline:auto">
+      <div class="contact-form">
+        <h2 class="section-title">أرسل رسالة</h2>
+        <form id="contact-form">
+          <div class="form-group"><label for="name">الاسم الكامل</label><input type="text" id="name" required></div>
+          <div class="form-group"><label for="email">البريد الإلكتروني</label><input type="email" id="email" required></div>
+          <div class="form-group"><label for="phone">رقم الهاتف</label><input type="tel" id="phone"></div>
+          <div class="form-group">
+            <label for="subject">الموضوع</label>
+            <select id="subject">
+              <option value="">اختر الموضوع</option>
+              <option value="support">الدعم الفني</option>
+              <option value="advertisement">الإعلان على الموقع</option>
+              <option value="partnership">شراكة</option>
+              <option value="suggestion">اقتراح</option>
+              <option value="complaint">شكوى</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="message">الرسالة</label><textarea id="message" required></textarea></div>
+          <button type="submit" class="btn">إرسال الرسالة</button>
+        </form>
+      </div>
+
+      <div class="contact-info">
+        <h2 class="section-title">معلومات التواصل</h2>
+        <div class="about-text">
+          <p>نحن متاحون للرد على استفساراتكم يوميًا من الساعة 8 صباحًا حتى 10 مساءً.</p>
+          <div class="contact-details">
+            <p>📞 الهاتف: 770929311</p>
+            <p>✉️ البريد: info@sayarat.com</p>
+            <p>📍 العنوان: إب - الدائري / اليمن</p>
+          </div>
+          <h3>وسائل التواصل الاجتماعي</h3>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f">📘</i></a>
+            <a href="#"><i class="fab fa-twitter"></i>🐦</a>
+            <a href="#"><i class="fab fa-instagram"></i>📸</a>
+            <a href="#"><i class="fab fa-youtube"></i>▶️</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>عن الموقع</h3>
+        <p>سيارات.كوم هو الوجهة الأولى لبيع وشراء السيارات في اليمن. نساعدك في العثور على سيارتك المثالية.</p>
+      </div>
+      <div class="footer-section">
+        <h3>روابط سريعة</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="cars.html">السيارات</a></li>
+          <li><a href="booking.html">الشراء</a></li>
+          <li><a href="about.html">عن الموقع</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>وسائل التواصل</h3>
+        <p>📞 الهاتف: 770929311</p>
+        <p>✉️ البريد: info@sayarat.com</p>
+        <p>🏢 العنوان: إب - الدائري / اليمن</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f">📘</i></a>
+          <a href="#"><i class="fab fa-twitter"></i>🐦</a>
+          <a href="#"><i class="fab fa-instagram"></i>📸</a>
+          <a href="#"><i class="fab fa-youtube"></i>▶️</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom"><p>© 2025 سيارات.كوم - جميع الحقوق محفوظة</p></div>
+  </div>
+</footer>
+
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<script src="js/script.js"></script>
+</body>
+</html>

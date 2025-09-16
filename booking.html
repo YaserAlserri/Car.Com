@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>الشراء - سيارات.كوم</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="container header-content">
+    <a href="index.html" class="logo">سيارات<span>.كوم</span></a>
+    <button class="menu-toggle" aria-label="القائمة">☰</button>
+    <nav>
+      <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="cars.html">السيارات</a></li>
+        <li><a href="booking.html" class="active">الشراء</a></li>
+        <li><a href="about.html">عن الموقع</a></li>
+        <li><a href="contact.html">اتصل بنا</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <div class="hero">
+      <div class="hero-content">
+        <h1>اشتري سيارتك الآن</h1>
+        <p>املأ النموذج التالي لإتمام عملية الشراء</p>
+      </div>
+    </div>
+
+    <div class="booking-container">
+      <div class="booking-content">
+        <div class="booking-form">
+          <h2 class="section-title">معلومات الحجز</h2>
+
+          <form id="booking-form">
+            <div class="form-group">
+              <label for="carSelect">اختر السيارة</label>
+              <select id="carSelect">
+                <option value="148250" data-tax="22238">مرسيدس جي كلاس 2025 — 148,250 $ دولار</option>
+                <option value="125000" data-tax="18750">تويوتا كامري 2023 — 125,000 $ دولار</option>
+                <option value="110000" data-tax="16500">هيونداي سوناتا 2022 — 110,000 $ دولار</option>
+                <option value="280000" data-tax="42000">نيسان باترول 2023 — 280,000 $ دولار</option>
+                <option value="190000" data-tax="28500">كيا سبورتاج 2024 — 190,000 $ دولار</option>
+                <option value="220000" data-tax="33000">مرسيدس 2023 — 220,000 $ دولار</option>
+                <option value="220000" data-tax="33000">كامري 2023 — 220,000 $ دولار</option>
+                <option value="220000" data-tax="33000">هوندا سيفيك 2023 — 220,000 $ دولار</option>
+                <option value="220000" data-tax="33000">تويوتا كورولا 2023 — 220,000 $ دولار</option>
+                <option value="220000" data-tax="33000">هيونداي سوناتا2 — 220,000 $ دولار</option>
+                <option value="220000" data-tax="33000">نيسان باترول2 2023 — 220,000 $ دولار</option>
+                <option value="220000" data-tax="33000">كيا سبورتاج2 2023 — 220,000 $ دولار</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="fullname">الاسم الكامل</label>
+              <input type="text" id="fullname" required placeholder="أدخل اسمك الكامل">
+            </div>
+
+            <div class="form-group">
+              <label for="email">البريد الإلكتروني (Gmail)</label>
+              <input type="email" id="email" required placeholder="example@gmail.com" pattern="^[^@\s]+@gmail\.com$" title="استخدم بريد Gmail فقط">
+            </div>
+
+            <div class="form-group">
+              <label for="phone">رقم الهاتف</label>
+              <input type="tel" id="phone" required placeholder="77XXXXXXXX" pattern="^(7\d{8}|0?7\d{8})$" title="أدخل رقم يبدأ بـ 7 ويتكون من 9 أرقام">
+            </div>
+
+            <div class="form-group">
+              <label for="cardNumber">رقم البطاقة</label>
+              <input type="text" id="cardNumber" required placeholder="1234 5678 9012 3456" inputmode="numeric">
+            </div>
+
+            <div class="payment-summary">
+              <h3>ملخص الدفع</h3>
+              <div class="summary-item">
+                <span>سعر السيارة:</span>
+                <span id="car-price">—</span>
+              </div>
+              <div class="summary-item">
+                <span>الضريبة (15%):</span>
+                <span id="tax-amount">—</span>
+              </div>
+              <div class="summary-item total">
+                <span>المجموع:</span>
+                <span id="total-amount">—</span>
+              </div>
+            </div>
+
+            <button type="submit" class="btn">تأكيد الشراء والدفع</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>عن الموقع</h3>
+        <p>سيارات.كوم هو الوجهة الأولى لبيع وشراء السيارات في اليمن. نساعدك في العثور على سيارتك المثالية.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>روابط سريعة</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="cars.html">السيارات</a></li>
+          <li><a href="booking.html">الشراء</a></li>
+          <li><a href="about.html">عن الموقع</a></li>
+          <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>وسائل التواصل</h3>
+        <p>📞 الهاتف: 770929311</p>
+        <p>✉️ البريد: info@sayarat.com</p>
+        <p>🏢 العنوان: إب - الدائري / اليمن</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f">📘</i></a>
+          <a href="#"><i class="fab fa-twitter"></i>🐦</a>
+          <a href="#"><i class="fab fa-instagram"></i>📸</a>
+          <a href="#"><i class="fab fa-youtube"></i>▶️</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2025 سيارات.كوم - جميع الحقوق محفوظة</p>
+    </div>
+  </div>
+</footer>
+
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<script src="js/script.js"></script>
+
+<script>
+(function () {
+  if (window.__bookingInit) return;
+
+  function updatePrice() {
+    var sel = document.getElementById('carSelect');
+    if (!sel) return;
+    var opt = sel.options[sel.selectedIndex];
+    var price = parseInt(opt.value || 0, 10);
+    var tax = parseInt(opt.getAttribute('data-tax') || 0, 10);
+    var total = price + tax;
+
+    var carPrice = document.getElementById('car-price');
+    var taxAmount = document.getElementById('tax-amount');
+    var totalAmount = document.getElementById('total-amount');
+
+    if (carPrice) carPrice.textContent = price.toLocaleString() + ' $ دولار';
+    if (taxAmount) taxAmount.textContent = tax.toLocaleString() + ' $ دولار';
+    if (totalAmount) totalAmount.textContent = total.toLocaleString() + ' $ دولار';
+  }
+
+  document.addEventListener('DOMContentLoaded', function () {
+    var sel = document.getElementById('carSelect');
+    if (sel) {
+      sel.addEventListener('change', updatePrice);
+      updatePrice(); 
+    }
+  });
+  window.__bookingInit = true;
+})();
+</script>
+
+</body>
+</html>

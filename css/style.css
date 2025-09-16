@@ -1,0 +1,111 @@
+:root{
+  --primary-color:#2c3e50;
+  --secondary-color:#e74c3c;
+  --light-color:#ecf0f1;
+  --dark-color:#34495e;
+}
+
+/* Reset + هندسة عامة */
+*{ box-sizing:border-box; margin:0; padding:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; }
+html,body{ height:100%; overflow-x:hidden; }
+body{ background:#f5f5f5; color:#333; line-height:1.6; min-height:100vh; display:flex; flex-direction:column; }
+body[dir="rtl"]{ text-align:right; }
+img,video{ max-width:100%; height:auto; display:block; }
+
+.container{ width:min(90%,1200px); margin:0 auto; padding:15px; }
+
+/* Header */
+header{ background:var(--primary-color); color:#fff; padding:1rem 0; position:sticky; top:0; z-index:50; }
+.header-content{ display:flex; justify-content:space-between; align-items:center; gap:1rem; flex-wrap:wrap; }
+.logo{ font-size:1.8rem; font-weight:700; color:#fff; text-decoration:none; }
+.logo span{ color:var(--secondary-color); }
+
+/* Nav + Mobile menu */
+.menu-toggle{ display:none; font-size:2rem; color:#fff; background:none; border:0; cursor:pointer; }
+nav ul{ display:flex; list-style:none; flex-wrap:wrap; }
+nav ul li{ margin-inline-start:1.5rem; }
+nav ul a{ color:#fff; text-decoration:none; padding:6px 10px; border-radius:4px; }
+nav ul a:hover,nav ul a.active{ background:var(--secondary-color); }
+
+@media (max-width:768px){
+  .menu-toggle{ display:block; }
+  nav ul{ display:none; flex-direction:column; gap:0.75rem; width:100%; margin-top:0.75rem; }
+  nav ul.show{ display:flex; }
+  nav ul li{ margin-inline-start:0; }
+}
+
+/* Hero */
+.hero{
+  background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)), #2c3e50;
+  color:#fff; border-radius:8px;
+  display:flex; align-items:center; justify-content:center; text-align:center;
+  padding:2.5rem 1rem; min-height:40svh;
+}
+.hero h1{ font-size:clamp(1.6rem,5vw,2.5rem); margin-bottom:0.75rem; }
+.hero p{ font-size:clamp(1rem,3.5vw,1.2rem); }
+
+/* أزرار */
+.btn, .back-link{
+  display:inline-block; background:var(--secondary-color); color:#fff;
+  padding:.8rem 1.2rem; border-radius:8px; font-weight:700; text-decoration:none; cursor:pointer;
+}
+.btn:hover,.back-link:hover{ background:#c0392b; }
+
+/* نماذج */
+.form-group{ margin-bottom:15px; }
+.form-group label{ display:block; margin-bottom:6px; font-weight:600; }
+.form-group input,.form-group select,.form-group textarea{
+  width:100%; padding:12px; border:1px solid #ddd; border-radius:8px; font-size:16px;
+}
+form{ max-width:680px; margin-inline:auto; }
+
+/* الشبكات العامة */
+.section-title{ text-align:center; margin:2rem 0; color:var(--dark-color); padding-bottom:10px; border-bottom:2px solid var(--secondary-color); }
+
+.cars-grid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:1.25rem; margin-bottom:2rem; }
+.car-card{ background:#fff; border-radius:12px; overflow:hidden; box-shadow:0 3px 10px rgba(0,0,0,.08); padding:18px; text-align:center; transition:transform .2s ease; }
+.car-card:hover{ transform:translateY(-4px); }
+.car-image{ height:200px; overflow:hidden; border-radius:8px; margin-bottom:12px; }
+.car-image img{ width:100%; height:100%; object-fit:cover; }
+.car-title{ font-size:1.15rem; color:var(--dark-color); margin-bottom:.4rem; }
+.car-price{ color:var(--secondary-color); font-weight:700; font-size:1.1rem; margin-bottom:.75rem; }
+.car-specs{ display:flex; flex-wrap:wrap; justify-content:space-between; gap:.5rem; color:#777; margin-bottom:.75rem; }
+
+/* تفاصيل سيارة */
+.car-details{ background:#fff; border-radius:12px; padding:20px; box-shadow:0 4px 15px rgba(0,0,0,.08); margin:20px 0; }
+.car-header{ display:flex; flex-wrap:wrap; gap:1.25rem; align-items:center; margin-bottom:1.25rem; }
+.car-info{ flex:2; min-width:260px; }
+.car-name{ font-size:clamp(1.4rem,3.5vw,2rem); color:var(--dark-color); margin-bottom:.6rem; }
+.car-price-large{ font-size:1.25rem; font-weight:700; color:var(--secondary-color); margin-bottom:.6rem; }
+
+.specs-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:1rem; margin:1.25rem 0; }
+.spec-card{ background:var(--light-color); padding:16px; border-radius:10px; border-inline-start:4px solid var(--secondary-color); }
+.spec-title{ font-weight:700; color:var(--dark-color); margin-bottom:.4rem; font-size:1.05rem; }
+.spec-value{ color:#555; font-size:1rem; }
+
+/* ملخص الدفع */
+.payment-summary .summary-item{ display:flex; justify-content:space-between; margin:.5rem 0; }
+.payment-summary .total{ font-weight:800; }
+
+/* Footer */
+footer{ background:var(--dark-color); color:#fff; padding:3rem 0 1rem; margin-top:auto; }
+.footer-content{ display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:1.25rem; }
+.footer-section h3{ margin-bottom:1rem; padding-bottom:6px; border-bottom:2px solid var(--secondary-color); }
+.footer-links{ list-style:none; }
+.footer-links li{ margin-bottom:.6rem; }
+.footer-links a{ color:#ddd; text-decoration:none; }
+.footer-links a:hover{ color:var(--secondary-color); }
+.social-links{ display:flex; gap:.75rem; margin-top:.75rem; }
+.social-links a{ width:40px; height:40px; background:var(--primary-color); color:#fff; border-radius:50%; text-align:center; line-height:40px; display:inline-block; }
+.social-links a:hover{ background:var(--secondary-color); }
+.footer-bottom{ text-align:center; padding-top:1.25rem; margin-top:1.25rem; border-top:1px solid rgba(255,255,255,.1); }
+
+/* تحسينات صغيرة للشاشات الصغيرة */
+@media (max-width:768px){
+  .hero{ padding:1.75rem 1rem; }
+  .car-header{ flex-direction:column; text-align:center; }
+  .car-image{ max-width:320px; height:240px; margin-inline:auto; }
+}
+@media (max-width:480px){
+  .car-image{ height:220px; }
+}
